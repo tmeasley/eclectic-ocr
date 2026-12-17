@@ -1,0 +1,23 @@
+{
+ "reviewed_utc": "2026-11-22T02:04:17Z",
+ "by": "claude (model), by eye from the review sheets and zooms against known glyphs of the same book",
+ "method": "every unit (sign and amount) compared with the crop; doubtful glyphs zoomed beside known ounce and drachm glyphs from the same volume",
+ "all_others": "match the print",
+ "exclude_lines": {
+  "emj1892-v52-p0255-L26": "ambiguous print: \"Mayer's Ointment, ?ij.\" carries a faint broken stroke above the 3, between the plain drachm and the barred ounce; released text reads ℥ij"
+ },
+ "exclude_units": {
+  "kings-v2-b11-324-p0646-09": {
+   "index": 1,
+   "unit": "ʒvi",
+   "why": "disputed: \"bay rum, ?vi\" looks closer to the ounce form than the drachm; HMM corrected_text reads ʒvi. Not overruled, not scored; reported to HMM"
+  }
+ },
+ "checked_and_kept": {
+  "emj1892-v52-p0497-L57": "bismuth ʒj: flat single top, matches the volume's drachm, not the barred ounce"
+ },
+ "removed_by_rebuild": {
+  "kings-v2-b4-003-p0169-01": "two printed lines in one box",
+  "kings-v2-b4-085-p0139-15": "two printed lines in one box"
+ }
+}
