@@ -1,0 +1,46 @@
+{
+ "arms": {
+  "ckpt": {
+   "all": {
+    "n": 2164,
+    "truncated": 1,
+    "cer_reading_all_pages_micro": 0.0318,
+    "cer_all_pages_ci": [
+     0.0234,
+     0.0405
+    ],
+    "cer_reading_micro": 0.0314,
+    "recall_micro": 0.9659,
+    "over_extraction_micro": 0.0345,
+    "truncation_rate": 0.00046189376443418013
+   },
+   "content": {
+    "n": 1736,
+    "truncated": 1,
+    "cer_reading_all_pages_micro": 0.0299,
+    "cer_all_pages_ci": [
+     0.0211,
+     0.0393
+    ],
+    "cer_reading_micro": 0.0295,
+    "recall_micro": 0.9662,
+    "over_extraction_micro": 0.0331,
+    "truncation_rate": 0.0005757052389176742
+   },
+   "sparse_blank": {
+    "n": 428,
+    "truncated": 0,
+    "cer_reading_all_pages_micro": 2.0506,
+    "cer_all_pages_ci": [
+     0.4265,
+     16.1026
+    ],
+    "cer_reading_micro": 2.0506,
+    "recall_micro": 0.6966,
+    "over_extraction_micro": 0.6135,
+    "truncation_rate": 0.0
+   }
+  }
+ },
+ "gt_revision": "b7bda5fac0471d6d2237360abc799c6d13559465"
+}
