@@ -22,7 +22,8 @@ No FineBooks page and no sign-test line was used in training. Both were used to 
 ## Use
 
 ```bash
-pip install torch transformers==5.22.2 peft==0.21.2 accelerate pillow kraken==7.2
+pip install kraken==7.2
+pip install torch transformers==5.22.2 peft==0.21.2 accelerate "safetensors>=0.8" pillow
 python -m reader.read page.png --adapter tmeasley/eclectic-ocr-0.8b --out page.jsonl
 ```
 
@@ -32,7 +33,7 @@ python -m reader.read page.png --adapter tmeasley/eclectic-ocr-0.8b --out page.j
 2. If the read repeated itself, hit the token cap, or is longer than the page can hold, read the page again line by line: Kraken finds the lines and the reader reads each line crop. The page's capacity is estimated from the size of its Kraken lines.
 3. On line reads, once a line has produced more leader dots than it can physically hold, dots are blocked, so contents-page leaders end and the page number gets written.
 
-`--no-rule` gives whole-page reads only. On FineBooks that scores 0.0387, because 28 pages loop and a looped page counts as an empty one.
+Install Kraken first: it pins an older safetensors, which transformers 5.22 refuses to import with. `--no-rule` gives whole-page reads only and does not need Kraken. On FineBooks that scores 0.0387, because 28 pages loop and a looped page counts as an empty one.
 
 The reader writes running heads and page numbers when they are printed, and marks italics as `*…*`.
 
