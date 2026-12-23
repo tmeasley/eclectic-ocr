@@ -2,7 +2,7 @@
 
 A 0.8B-parameter OCR reader for 19th-century medical print, built to keep the pharmacy signs that general OCR models drop or confuse: ℥ (ounce), ʒ (drachm), ℈ (scruple) and their amounts. It is a LoRA fine-tune of [OvisOCR3](https://huggingface.co/ATH-MaaS/OvisOCR3) (revision `5b25238`), made for the Eclectic School of Herbal Medicine's work on the 19th-century Eclectic medical journals.
 
-- **Weights:** Hugging Face `tmeasley/eclectic-ocr-0.8b` (CC-BY-SA 4.0; upload pending). See [MODEL_CARD.md](MODEL_CARD.md).
+- **Weights:** Hugging Face `eclecticherbalist/eclectic-ocr-0.8b` (CC-BY-SA 4.0; upload pending). See [MODEL_CARD.md](MODEL_CARD.md).
 - **Code in this repository:** Apache-2.0 ([LICENSE](LICENSE)).
 - **Sign test labels and crops:** CC-BY 4.0 ([LICENSE-DATA](LICENSE-DATA)).
 
@@ -24,7 +24,7 @@ No FineBooks page and no sign-test line was used in training. Both were used to 
 ```bash
 pip install kraken==7.2
 pip install torch transformers==5.22.2 peft==0.21.2 accelerate "safetensors>=0.8" pillow
-python -m reader.read page.png --adapter tmeasley/eclectic-ocr-0.8b --out page.jsonl
+python -m reader.read page.png --adapter eclecticherbalist/eclectic-ocr-0.8b --out page.jsonl
 ```
 
 `reader/read.py` applies the reading rule used for the results above:

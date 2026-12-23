@@ -25,7 +25,7 @@ A LoRA adapter for [ATH-MaaS/OvisOCR3](https://huggingface.co/ATH-MaaS/OvisOCR3)
 | `adapter_model.safetensors` | `d718ea9b77361df1376d0f0bb2a48e895c52b84e7d754ed7cdf9e090535aa3a0` |
 | `adapter_config.json` | `34a806233efc224bd594d4ca79740178b89d339edf9182ef2c0fe26959355449` |
 
-Load the base model's processor (no tokenizer files ship here) with `min_pixels=128*32*32, max_pixels=2700*32*32`, then `PeftModel.from_pretrained(base, "tmeasley/eclectic-ocr-0.8b")`. If you merge the adapter for vLLM, pass the pixel budget as flat `mm_processor_kwargs` (`{"min_pixels": ..., "max_pixels": ...}`). vLLM 0.22.1 ignores the nested `images_kwargs` form and then reads at a different size, which cost 3 of 134 sign units in our tests.
+Load the base model's processor (no tokenizer files ship here) with `min_pixels=128*32*32, max_pixels=2700*32*32`, then `PeftModel.from_pretrained(base, "eclecticherbalist/eclectic-ocr-0.8b")`. If you merge the adapter for vLLM, pass the pixel budget as flat `mm_processor_kwargs` (`{"min_pixels": ..., "max_pixels": ...}`). vLLM 0.22.1 ignores the nested `images_kwargs` form and then reads at a different size, which cost 3 of 134 sign units in our tests.
 
 Prompt: `Transcribe all printed text in reading order. Preserve words, names, numbers, negation and pharmaceutical symbols. Do not explain or invent missing text. Return only the transcription.` (whole pages: "all text" in place of "all printed text"). Greedy decoding.
 
