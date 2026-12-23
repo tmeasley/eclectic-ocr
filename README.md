@@ -2,7 +2,7 @@
 
 A 0.8B-parameter OCR reader for 19th-century medical print, built to keep the pharmacy signs that general OCR models drop or confuse: ℥ (ounce), ʒ (drachm), ℈ (scruple) and their amounts. It is a LoRA fine-tune of [OvisOCR3](https://huggingface.co/ATH-MaaS/OvisOCR3) (revision `5b25238`), made for the Eclectic School of Herbal Medicine's work on the 19th-century Eclectic medical journals.
 
-- **Weights:** Hugging Face `tmeasley/eclectic-ocr-0.8b` (CC-BY-SA 4.0). See [MODEL_CARD.md](MODEL_CARD.md).
+- **Weights:** Hugging Face `tmeasley/eclectic-ocr-0.8b` (CC-BY-SA 4.0; upload pending). See [MODEL_CARD.md](MODEL_CARD.md).
 - **Code in this repository:** Apache-2.0 ([LICENSE](LICENSE)).
 - **Sign test labels and crops:** CC-BY 4.0 ([LICENSE-DATA](LICENSE-DATA)).
 
@@ -56,7 +56,7 @@ Two other rounds were tried and dropped. Training with 120 blank pages against o
 
 ## Print Check
 
-Human review in this project is done through Print Check, a card game Thomas Easley designed: one crop per card, two to four buttons, a progress meter, and no hint of the machine's answer before the reviewer answers. Cards are only made for items the pipeline cannot settle, or for random spot checks that estimate an error rate. His Print Check calls on 1850s ounce and drachm signs became training lines, Before those lines, our readers got 61 to 82 of 210 held-out 1850s ounce and drachm signs right; with them, 202 to 203. Print Check itself will be published with the full transcription pipeline.
+Human review in this project is done through Print Check, a card game Thomas Easley designed: one crop per card, two to four buttons, a progress meter, and no hint of the machine's answer before the reviewer answers. Cards are only made for items the pipeline cannot settle, or for random spot checks that estimate an error rate. His Print Check calls on 1850s ounce and drachm signs became training lines. Before those lines, our readers got 61 to 82 of 210 held-out 1850s ounce and drachm signs right; with them, 202 to 203. Print Check itself will be published with the full transcription pipeline.
 
 ## Credits and AI use
 
